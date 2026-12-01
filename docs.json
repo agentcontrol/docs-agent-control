@@ -259,5 +259,47 @@
         ]
       }
     ]
-  }
+  },
+  "redirects": [
+    {
+      "source": "/ui-quickstart",
+      "destination": "/core/ui-quickstart"
+    },
+    {
+      "source": "/quickstart",
+      "destination": "/core/quickstart"
+    },
+    {
+      "source": "/introduction",
+      "destination": "/core/overview"
+    },
+    {
+      "source": "/architecture",
+      "destination": "/concepts/architecture"
+    },
+    {
+      "source": "/concepts",
+      "destination": "/concepts/overview"
+    },
+    {
+      "source": "/configuration",
+      "destination": "/core/configuration"
+    },
+    {
+      "source": "/reference",
+      "destination": "/core/reference"
+    },
+    {
+      "source": "/core/concepts",
+      "destination": "/concepts/overview"
+    },
+    {
+      "source": "/core/architecture",
+      "destination": "/concepts/architecture"
+    },
+    {
+      "source": "/examples/galileo-luna",
+      "destination": "/examples/galileo-luna2"
+    }
+  ]
 }
