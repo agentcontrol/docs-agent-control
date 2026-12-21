@@ -37,7 +37,7 @@ jobs:
           path: ${{ steps.run-check.outputs.summary_path }}
 
       - name: Comment on PR with summary
-        if: ${{ github.event_name == 'pull_request' && always() }}
+        if: ${{ always() && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository }}
         uses: marocchino/sticky-pull-request-comment@v2
         with:
           header: Card Links Check
